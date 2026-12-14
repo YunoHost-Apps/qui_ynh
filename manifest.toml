@@ -7,7 +7,7 @@ name = "Qui"
 description.en = "qBittorrent web UI"
 description.fr = "Interface utilisateur Web qBittorrent"
 
-version = "1.13.1~ynh1"
+version = "1.38.0~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -18,9 +18,9 @@ admindoc = "https://getqui.com/docs/intro"
 code = "https://github.com/autobrr/qui"
 
 [integration]
-yunohost = ">= 12.1.38"
+yunohost = ">= 12.1.40"
 helpers_version = "2.1"
-architectures = "all"
+architectures = ["amd64", "arm64", "armhf"]
 multi_instance = true
 
 ldap = false
@@ -47,18 +47,18 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-     in_subdir = false
-    amd64.url = "https://github.com/autobrr/qui/releases/download/v1.13.1/qui_1.13.1_linux_x86_64.tar.gz"
-    amd64.sha256 = "231de1865f46ce3cee3c2909401c3fb302077d8c8ffed27cd7e2d48e039d152e"
-    arm64.url = "https://github.com/autobrr/qui/releases/download/v1.13.1/qui_1.13.1_linux_arm64.tar.gz"
-    arm64.sha256 = "99cd052b06c06737f541797f444f9842acb4b021c48e0ff7961077046a63ffb1"
-    armhf.url = "https://github.com/autobrr/qui/releases/download/v1.13.1/qui_1.13.1_linux_x86_64.tar.gz"
-    armhf.sha256 = "99fb028b047dc11d4104a50fb1c623a5e269557874b16663ba153b4f6e54c571"
+    in_subdir = false
+    amd64.url = "https://github.com/autobrr/qui/releases/download/v1.38.0/qui_1.38.0_linux_x86_64.tar.gz"
+    amd64.sha256 = "c542525a3a99d9ca936aa1b05e2337740b55e3ce6f36ff6192c8d3cb228a7460"
+    arm64.url = "https://github.com/autobrr/qui/releases/download/v1.38.0/qui_1.38.0_linux_arm64.tar.gz"
+    arm64.sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    armhf.url = "https://github.com/autobrr/qui/releases/download/v1.38.0/qui_1.38.0_linux_arm.tar.gz"
+    armhf.sha256 = "109cbd1c2b5dbe881f60e8ce4ca0d34dddf504db63c245fb54e059fcbf704f89"
 
     autoupdate.strategy = "latest_github_release"
-    autoupdate.asset.amd64 = ".*_linux_x86_64.tar.gz"
-    autoupdate.asset.armhf = ".*_linux_x86_64.tar.gz"
-    autoupdate.asset.arm64 = ".*_linux_arm64.tar.gz"
+    autoupdate.asset.amd64 = "qui_\\d+(\\.\\d+)+_linux_x86_64\\.tar\\.gz"
+    autoupdate.asset.arm64 = "qui_\\d+(\\.\\d+)+_linux_arm64\\.tar\\.gz"
+    autoupdate.asset.armhf = "qui_\\d+(\\.\\d+)+_linux_arm\\.tar\\.gz"
 
     [resources.system_user]
 
