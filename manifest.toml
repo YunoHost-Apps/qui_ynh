@@ -7,7 +7,7 @@ name = "Qui"
 description.en = "qBittorrent web UI"
 description.fr = "Interface utilisateur Web qBittorrent"
 
-version = "1.40.0~ynh1"
+version = "1.41.0~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -44,12 +44,12 @@ ram.runtime = "50M"
 
     [resources.sources.main]
     in_subdir = false
-    amd64.url = "https://github.com/autobrr/qui/releases/download/v1.40.0/qui_1.40.0_linux_x86_64.tar.gz"
-    amd64.sha256 = "4eb03e5a9ec247e353867193814eb0e0b838f4660d15c5c47cce93a8b727b27e"
-    arm64.url = "https://github.com/autobrr/qui/releases/download/v1.40.0/qui_1.40.0_linux_arm64.tar.gz"
-    arm64.sha256 = "4692bbfc87d356d26e90eaed967099529c43295924af27ea2f1a644bed863a51"
-    armhf.url = "https://github.com/autobrr/qui/releases/download/v1.40.0/qui_1.40.0_linux_arm.tar.gz"
-    armhf.sha256 = "b610e75776dbccba7c410ce13d550bf260420e478f3892081d595a9de88fa404"
+    amd64.url = "https://github.com/autobrr/qui/releases/download/v1.41.0/qui_1.41.0_linux_x86_64.tar.gz"
+    amd64.sha256 = "94bed07c1f6ee9e7129ca8e7969fbc71fd03f23a2a1ab25240ed6d65bc6961b2"
+    arm64.url = "https://github.com/autobrr/qui/releases/download/v1.41.0/qui_1.41.0_linux_arm64.tar.gz"
+    arm64.sha256 = "60d195bc7eb624db9e3eb6dd2c61c3482d98e52e053ee5e7f04574cecc39edca"
+    armhf.url = "https://github.com/autobrr/qui/releases/download/v1.41.0/qui_1.41.0_linux_arm.tar.gz"
+    armhf.sha256 = "fff64eadf4df956290fe32ed4c56624141beebb679862f651a2ae424a27d6d79"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = "qui_\\d+(\\.\\d+)+_linux_x86_64\\.tar\\.gz"
